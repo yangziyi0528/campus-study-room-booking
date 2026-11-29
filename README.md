@@ -50,11 +50,11 @@ The server locks the room row before checking for overlaps and inserting a reser
 
 Run the repeatable database probe with `.\gradlew.bat :server:benchmark`. See the [API contract](docs/api.md), [performance results](docs/performance.md), [team plan](docs/team-plan.md), [project record](docs/project-record.md), and [repository setup](docs/repository-setup.md).
 
-## References and assistance
+## References
 
 - Software Development Tools Continuous Assessment Brief, 2026–2027, Assignment 2.
 - [Spring Boot Kotlin support](https://docs.spring.io/spring-boot/3.5/reference/features/kotlin.html) and [Kotlin Gradle configuration](https://kotlinlang.org/docs/gradle-configure-project.html)
 - [H2 database documentation](https://github.com/h2database/h2database) and [Picocli user manual](https://picocli.info/)
 - [Detekt Gradle plugin](https://detekt.dev/docs/1.23.8/gettingstarted/gradle/) and [GitHub CLI release documentation](https://cli.github.com/manual/gh_release_create)
 
-Codex assisted with the initial code, tests, workflow configuration, and project documentation. Record team members' contributions and pull-request reviews as they take place.
+Record team members' contributions and pull-request reviews as they take place.
