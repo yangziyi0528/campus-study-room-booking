@@ -56,5 +56,3 @@ Run the repeatable database probe with `.\gradlew.bat :server:benchmark`. See th
 - [Spring Boot Kotlin support](https://docs.spring.io/spring-boot/3.5/reference/features/kotlin.html) and [Kotlin Gradle configuration](https://kotlinlang.org/docs/gradle-configure-project.html)
 - [H2 database documentation](https://github.com/h2database/h2database) and [Picocli user manual](https://picocli.info/)
 - [Detekt Gradle plugin](https://detekt.dev/docs/1.23.8/gettingstarted/gradle/) and [GitHub CLI release documentation](https://cli.github.com/manual/gh_release_create)
-
-The [assessment report](docs/report.md) documents the verification results, team process, and development assistance disclosure.
